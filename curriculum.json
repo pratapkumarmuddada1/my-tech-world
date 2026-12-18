@@ -1,0 +1,112 @@
+{
+  "curriculum": [
+    {
+      "level": 1,
+      "title": "Computer Explorer",
+      "duration": "2 weeks",
+      "topics": [
+        "What is a computer?",
+        "Parts of a computer",
+        "Hardware and software",
+        "Keyboard, mouse and files",
+        "How websites work",
+        "Logic and algorithms"
+      ]
+    },
+    {
+      "level": 2,
+      "title": "Scratch Programmer",
+      "duration": "4 weeks",
+      "topics": [
+        "Meet Scratch and sprites",
+        "Motion and events",
+        "Loops and conditions",
+        "Variables",
+        "Create an animation",
+        "Build a maze game"
+      ]
+    },
+    {
+      "level": 3,
+      "title": "HTML Web Developer",
+      "duration": "4 weeks",
+      "topics": [
+        "HTML structure",
+        "Headings and paragraphs",
+        "Images and links",
+        "Lists and tables",
+        "Forms",
+        "Personal webpage"
+      ]
+    },
+    {
+      "level": 4,
+      "title": "CSS Designer",
+      "duration": "4 weeks",
+      "topics": [
+        "CSS basics",
+        "Colours and fonts",
+        "Spacing and borders",
+        "Flexbox",
+        "Responsive layouts",
+        "Portfolio page"
+      ]
+    },
+    {
+      "level": 5,
+      "title": "JavaScript Explorer",
+      "duration": "6 weeks",
+      "topics": [
+        "Variables",
+        "Conditions",
+        "Loops",
+        "Functions",
+        "Events",
+        "Interactive quiz"
+      ]
+    },
+    {
+      "level": 6,
+      "title": "Python Programmer",
+      "duration": "6 weeks",
+      "topics": [
+        "Python basics",
+        "Print and variables",
+        "Data types",
+        "Conditions and loops",
+        "Functions and lists",
+        "Number game"
+      ]
+    },
+    {
+      "level": 7,
+      "title": "Computer Science & Engineering",
+      "duration": "6 weeks",
+      "topics": [
+        "CPU, RAM and storage",
+        "Binary numbers",
+        "Networks",
+        "Databases",
+        "Cybersecurity",
+        "Linux, Git and AI"
+      ]
+    },
+    {
+      "level": 8,
+      "title": "Young Software Engineer",
+      "duration": "Ongoing",
+      "topics": [
+        "Advanced web projects",
+        "Python projects",
+        "APIs and data",
+        "GitHub portfolio",
+        "Responsible AI",
+        "Final project"
+      ]
+    }
+  ],
+  "accessibility": {
+    "instructions": "All essential instructions are written and visual. Audio is never required.",
+    "video_guidance": "Prefer accurate captions, visible demonstrations and written summaries."
+  }
+}

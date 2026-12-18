@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10172a">
+  <meta name="description" content="My Tech World — a visual, accessible coding academy for young learners.">
+  <title>My Tech World | Learn • Practise • Create</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#" data-page="home" aria-label="My Tech World home">
+      <span class="brand-mark">⌘</span>
+      <span><strong>MY TECH WORLD</strong><small>LEARN • PRACTISE • CREATE</small></span>
+    </a>
+    <div class="top-actions">
+      <button class="icon-button" id="fontToggle" title="Increase text size" aria-label="Increase text size">A+</button>
+      <button class="profile-button" id="parentOpen"><span class="profile-dot"></span> Parent area</button>
+    </div>
+  </header>
+
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="side-label">YOUR ACADEMY</div>
+      <button class="nav-link active" data-page="home"><span>⌂</span> Home</button>
+      <button class="nav-link" data-page="roadmap"><span>🗺</span> My learning path</button>
+      <button class="nav-link" data-page="sessions"><span>▣</span> Daily sessions</button>
+      <button class="nav-link" data-page="lab"><span>⌨</span> Coding playground</button>
+      <button class="nav-link" data-page="resources"><span>◈</span> Free coding lab</button>
+      <button class="nav-link" data-page="videos"><span>▷</span> Video academy</button>
+      <button class="nav-link" data-page="projects"><span>▤</span> My projects</button>
+      <button class="nav-link" data-page="achievements"><span>✦</span> Achievements</button>
+      <div class="sidebar-note">
+        <span class="note-icon">💡</span>
+        <strong>Small steps make big things.</strong>
+        <p>Learn at your own pace. Every try makes you better.</p>
+      </div>
+      <div class="access-note"><span>👁</span> Designed for visual learning<br> No listening required</div>
+    </aside>
+
+    <main id="main" class="main-content" tabindex="-1">
+      <section class="page active" id="page-home">
+        <div class="welcome-banner">
+          <div class="welcome-copy">
+            <span class="eyebrow light">YOUR PERSONAL CODING ACADEMY</span>
+            <h1>Hey, future<br><em>computer engineer!</em> 👋</h1>
+            <p>Discover technology, learn to code and build amazing things — one mission at a time.</p>
+            <button class="button button-white" data-go="sessions">Start today's mission <span>→</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="laptop"><div class="laptop-screen"><span> &lt;/&gt; </span><i>0101</i><b>CREATE</b></div><div class="laptop-base"></div></div>
+            <div class="float-chip chip-one">HTML</div><div class="float-chip chip-two">JS ✦</div><div class="float-chip chip-three">0101</div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><span class="eyebrow">YOUR PROGRESS</span><h2>Your coding journey</h2></div>
+          <span class="date-pill" id="todayDate"></span>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon blue">▣</span><div><strong id="statLessons">0</strong><small>Lessons completed</small></div></article>
+          <article class="stat-card"><span class="stat-icon purple">⚡</span><div><strong id="statPoints">0</strong><small>Coding points</small></div></article>
+          <article class="stat-card"><span class="stat-icon orange">🔥</span><div><strong id="statStreak">0</strong><small>Practice-day streak</small></div></article>
+          <article class="stat-card"><span class="stat-icon green">🚀</span><div><strong id="statProjects">0</strong><small>Projects saved</small></div></article>
+        </div>
+
+        <div class="home-grid">
+          <article class="panel mission-panel">
+            <div class="panel-title"><div><span class="eyebrow">READY WHEN YOU ARE</span><h3>Today's learning mission</h3></div><span class="live-dot">● YOUR NEXT STEP</span></div>
+            <div class="mission-content">
+              <div class="mission-illustration">🧩</div>
+              <div><span class="level-tag" id="homeLevel">LEVEL 1 · COMPUTER EXPLORER</span><h3 id="homeMission">Meet your computer</h3><p id="homeMissionDesc">Discover the parts that make a computer work.</p><button class="button button-primary" data-go="sessions">Open lesson <span>→</span></button></div>
+            </div>
+          </article>
+          <article class="panel progress-panel">
+            <div class="panel-title"><div><span class="eyebrow">KEEP GOING</span><h3>Overall progress</h3></div><span class="progress-emoji">🌱</span></div>
+            <div class="progress-number"><strong id="progressPercent">0%</strong><span>of your learning journey</span></div>
+            <div class="progress-track"><span id="progressBar" style="width:0%"></span></div>
+            <p class="muted small" id="progressMessage">Your journey starts with one lesson.</p>
+            <button class="text-button" data-go="roadmap">Explore your learning path →</button>
+          </article>
+        </div>
+
+        <div class="section-heading compact"><div><span class="eyebrow">EXPLORE AND BUILD</span><h2>Your learning zones</h2></div></div>
+        <div class="zone-grid">
+          <button class="zone-card zone-scratch" data-go="resources"><span class="zone-emoji">🧱</span><strong>Block coding</strong><small>Make games and animations</small><span class="zone-arrow">↗</span></button>
+          <button class="zone-card zone-web" data-go="lab"><span class="zone-emoji">🌐</span><strong>Web development</strong><small>Create your own websites</small><span class="zone-arrow">↗</span></button>
+          <button class="zone-card zone-python" data-go="resources"><span class="zone-emoji">🐍</span><strong>Python world</strong><small>Learn a powerful language</small><span class="zone-arrow">↗</span></button>
+          <button class="zone-card zone-video" data-go="videos"><span class="zone-emoji">🎬</span><strong>Watch and learn</strong><small>Visual learning resources</small><span class="zone-arrow">↗</span></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-roadmap">
+        <div class="page-heading"><span class="eyebrow">YOUR BIG ADVENTURE</span><h1>My learning path 🗺</h1><p>Eight exciting levels take you from computer explorer to young software engineer. Move at your own speed.</p></div>
+        <div id="roadmapList" class="roadmap-list"></div>
+      </section>
+
+      <section class="page" id="page-sessions">
+        <div class="page-heading"><span class="eyebrow">ONE DAY • ONE NEW SKILL</span><h1>Daily learning sessions ✨</h1><p>Read it. See it. Try it. You can repeat any lesson whenever you want.</p></div>
+        <div class="session-layout">
+          <div class="panel session-list-panel"><h3>Choose a session</h3><div id="sessionList" class="session-list"></div></div>
+          <article class="panel lesson-panel" id="lessonDetail"><div class="empty-state"><span>📘</span><h3>Choose your first lesson</h3><p>Select a session from the list to begin.</p></div></article>
+        </div>
+      </section>
+
+      <section class="page" id="page-lab">
+        <div class="page-heading"><span class="eyebrow">EXPERIMENT • MAKE • DISCOVER</span><h1>Coding playground ⌨</h1><p>Write HTML, CSS and JavaScript. Press Run and see your creation come alive.</p></div>
+        <div class="playground panel">
+          <div class="editor-toolbar"><div><span class="editor-dot red"></span><span class="editor-dot yellow"></span><span class="editor-dot green"></span><strong>MY FIRST WEBPAGE</strong></div><div class="editor-actions"><button class="button button-ghost" id="resetCode">Reset</button><button class="button button-primary" id="runCode">▶ Run code</button></div></div>
+          <div class="editor-grid">
+            <div class="code-editors">
+              <label class="editor-label" for="htmlCode"><span class="lang-html">●</span> HTML</label><textarea id="htmlCode" spellcheck="false" aria-label="HTML code editor"></textarea>
+              <label class="editor-label" for="cssCode"><span class="lang-css">●</span> CSS</label><textarea id="cssCode" spellcheck="false" aria-label="CSS code editor"></textarea>
+              <label class="editor-label" for="jsCode"><span class="lang-js">●</span> JavaScript</label><textarea id="jsCode" spellcheck="false" aria-label="JavaScript code editor"></textarea>
+            </div>
+            <div class="preview-wrap"><div class="preview-heading"><strong>LIVE PREVIEW</strong><span>↗ Your result</span></div><iframe id="preview" title="Your code preview" sandbox="allow-scripts"></iframe></div>
+          </div>
+          <div class="playground-tip"><span>💡</span><span><strong>Try this:</strong> Change the heading text or the background colour, then press Run code.</span></div>
+        </div>
+        <div class="info-banner"><span>🛡️</span><div><strong>Safe coding space</strong><p>Your code runs inside a protected preview on this page. Never paste passwords or personal information into code.</p></div></div>
+      </section>
+
+      <section class="page" id="page-resources">
+        <div class="page-heading"><span class="eyebrow">TOOLS TO HELP YOU BUILD</span><h1>Free coding lab 🧰</h1><p>Explore beginner-friendly coding websites and tools. Some are open source; others provide free learning access.</p></div>
+        <div class="filter-row"><input id="resourceSearch" class="search-input" type="search" placeholder="Search tools, e.g. Scratch or Python…" aria-label="Search coding tools"><select id="resourceCategory" aria-label="Filter resources"><option value="all">All categories</option><option value="Block coding">Block coding</option><option value="Web development">Web development</option><option value="Python">Python</option><option value="Computer science">Computer science</option><option value="Developer tools">Developer tools</option></select></div>
+        <div id="resourceGrid" class="resource-grid"></div>
+        <p class="footnote">Free access does not always mean open source. Some websites require an account, have age limits or change their free-plan terms. Ask a parent before signing up.</p>
+      </section>
+
+      <section class="page" id="page-videos">
+        <div class="page-heading"><span class="eyebrow">WATCH • PAUSE • PRACTISE</span><h1>Video academy 🎬</h1><p>Choose visual tutorials. Look for accurate captions and on-screen demonstrations. A written lesson is included alongside each recommendation.</p></div>
+        <div class="info-banner"><span>👁</span><div><strong>Our accessibility rule</strong><p>Prefer videos with accurate English captions, visible code demonstrations and clear on-screen steps. Captions can contain mistakes, so use the written explanation too.</p></div></div>
+        <div class="filter-row"><input id="videoSearch" class="search-input" type="search" placeholder="Search video topics…" aria-label="Search video topics"><select id="videoLevel" aria-label="Filter video level"><option value="all">All levels</option><option>Beginner</option><option>Intermediate</option></select></div>
+        <div id="videoGrid" class="resource-grid"></div>
+        <div class="panel add-video-inline"><div><strong>Parent adding a useful video?</strong><p class="muted small">Add a YouTube link and a short written summary from the Parent area.</p></div><button class="button button-outline" id="parentOpen2">Open parent area</button></div>
+      </section>
+
+      <section class="page" id="page-projects">
+        <div class="page-heading"><span class="eyebrow">YOUR IDEAS LIVE HERE</span><h1>My projects 🚀</h1><p>Save your creations and watch your skills grow. Start with a tiny idea and improve it.</p></div>
+        <div class="panel project-create"><div><span class="eyebrow">MADE SOMETHING?</span><h3>Add your project to the gallery</h3><p class="muted small">Save a project name and a short note about what you built.</p></div><button class="button button-primary" id="addProject">＋ Add a project</button></div>
+        <div id="projectGrid" class="project-grid"></div>
+      </section>
+
+      <section class="page" id="page-achievements">
+        <div class="page-heading"><span class="eyebrow">EVERY STEP COUNTS</span><h1>My achievements 🏆</h1><p>Badges celebrate practice, curiosity and the things you create. There is no race.</p></div>
+        <div class="achievement-summary panel"><div class="big-trophy">🏆</div><div><span class="eyebrow">YOUR COLLECTION</span><h2 id="badgeCount">0 badges earned</h2><p class="muted">Keep exploring to unlock more achievements.</p></div></div>
+        <div id="badgeGrid" class="badge-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="parentModal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="parentTitle">
+      <div class="modal-header"><div><span class="eyebrow">ADULT SETTINGS</span><h2 id="parentTitle">Parent area 🔒</h2></div><button class="close-button" id="parentClose" aria-label="Close parent area">×</button></div>
+      <p class="muted small">This simple Version 1 parent area is a convenience screen, not a secure authentication system. Do not publish private information here.</p>
+      <div class="parent-tabs"><button class="tab-button active" data-tab="addResourceTab">Add coding tool</button><button class="tab-button" data-tab="addVideoTab">Add video</button><button class="tab-button" data-tab="progressTab">Progress</button></div>
+      <div class="parent-tab active" id="addResourceTab">
+        <form id="resourceForm" class="stack-form">
+          <label>Tool name<input name="name" required maxlength="60" placeholder="e.g. HTML tutorial"></label>
+          <label>Website URL<input name="url" type="url" required placeholder="https://example.com"></label>
+          <label>Category<select name="category"><option>Block coding</option><option>Web development</option><option>Python</option><option>Computer science</option><option>Developer tools</option></select></label>
+          <label>Short description<input name="description" required maxlength="140" placeholder="What can the student learn?"></label>
+          <label>Access type<select name="type"><option>Free access</option><option>Open source</option><option>Free tier</option></select></label>
+          <button class="button button-primary" type="submit">Save coding tool</button>
+        </form>
+      </div>
+      <div class="parent-tab" id="addVideoTab">
+        <form id="videoForm" class="stack-form">
+          <label>Video or channel title<input name="title" required maxlength="80" placeholder="e.g. HTML basics"></label>
+          <label>YouTube URL<input name="url" type="url" required placeholder="https://www.youtube.com/watch?v=..."></label>
+          <label>Topic<input name="topic" required placeholder="HTML / Scratch / Python"></label>
+          <label>Learning level<select name="level"><option>Beginner</option><option>Intermediate</option></select></label>
+          <label>Written summary<textarea name="summary" required rows="3" placeholder="Explain what the student will see and learn."></textarea></label>
+          <button class="button button-primary" type="submit">Save video resource</button>
+        </form>
+      </div>
+      <div class="parent-tab" id="progressTab"><div id="parentProgress"></div><button class="button button-outline danger-button" id="resetProgress">Reset all learning progress</button></div>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <footer class="footer"><span>MY TECH WORLD</span><span>Curiosity today. Creativity tomorrow. 💙</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
